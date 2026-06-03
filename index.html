@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>document.documentElement.classList.add('js');</script>
+<title>LETA PLUS — Yeni Nesil Kilo Kontrol & Bakım Merkezi | Ödemiş</title>
+<meta name="description" content="LETA PLUS Ödemiş — Leta Vacu, Leta Roll, EMS Ultra, G5 bölgesel incelme, lazer epilasyon, cilt bakımı ve kalıcı makyaj. 101 Google yorumunda 5.0 puan. Randevu için hemen ulaşın." />
+<meta property="og:title" content="LETA PLUS — Yeni Nesil Kilo Kontrol & Bakım Merkezi" />
+<meta property="og:description" content="Ödemiş'in güvenilen wellness & bakım merkezi. 5.0 ★ / 101 yorum." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --cream:#FAF6EF;
+  --cream-2:#F6EFE3;
+  --sand:#F1E9DC;
+  --sand-line:#E4D8C4;
+  --espresso:#2B2723;
+  --espresso-2:#221F1B;
+  --ink-soft:#6B5E4F;
+  --gold:#E5B33D;
+  --gold-soft:#F0CE7E;
+  --gold-ink:#876010;
+  --clay:#C2674A;
+  --clay-soft:#E3A98C;
+  --clay-ink:#A4492B;
+  --white:#FFFFFF;
+
+  --maxw:1200px;
+  --r-sm:10px;
+  --r-md:18px;
+  --r-lg:28px;
+  --r-pill:999px;
+  --shadow-soft:0 18px 50px -24px rgba(43,39,35,.28);
+  --shadow-card:0 8px 28px -18px rgba(43,39,35,.35);
+  --ease:cubic-bezier(.22,.61,.36,1);
+
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"Manrope", system-ui, -apple-system, sans-serif;
+  --script:"Caveat", cursive;
+}
+
+/* ============ RESET ============ */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);
+  background:var(--cream);
+  color:var(--espresso);
+  line-height:1.65;
+  font-weight:400;
+  font-size:17px;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+
+/* ============ A11Y ============ */
+:focus-visible{outline:3px solid var(--clay-ink);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--espresso);color:var(--cream);
+  padding:12px 20px;border-radius:0 0 var(--r-sm) 0;z-index:200;font-weight:600}
+.skip:focus{left:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ============ LAYOUT HELPERS ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--script);font-size:1.5rem;color:var(--clay-ink);line-height:1;font-weight:600}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;font-weight:600;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink)}
+.kicker::before{content:"";width:26px;height:1.5px;background:var(--gold)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.06;letter-spacing:-.015em}
+.section-title{font-size:clamp(2rem,4.5vw,3.4rem);margin:.5rem 0 .8rem}
+.lead{color:var(--ink-soft);font-size:1.08rem;max-width:56ch}
+
+section{padding:clamp(64px,9vw,120px) 0}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-weight:600;font-size:1rem;padding:15px 26px;border-radius:var(--r-pill);
+  min-height:52px;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--gold);color:var(--espresso);box-shadow:0 10px 24px -12px rgba(229,179,61,.9)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 32px -12px rgba(229,179,61,.95)}
+.btn-ghost{background:transparent;color:var(--espresso);border:1.5px solid var(--sand-line)}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--espresso);background:rgba(43,39,35,.03)}
+.btn-dark{background:var(--espresso);color:var(--cream)}
+.btn-dark:hover{transform:translateY(-3px);background:var(--espresso-2)}
+
+/* ============ NAV ============ */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
+.nav.scrolled{background:rgba(250,246,239,.82);backdrop-filter:blur(14px) saturate(1.2);
+  box-shadow:0 1px 0 var(--sand-line)}
+.nav-inner{max-width:var(--maxw);margin:0 auto;padding:14px 24px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:600;
+  font-size:1.18rem;letter-spacing:-.01em}
+.brand img{width:42px;height:42px;border-radius:11px;object-fit:cover;box-shadow:var(--shadow-card)}
+.brand b{font-weight:600}.brand span{color:var(--gold-ink);font-style:italic}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);transition:color .2s;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;
+  background:var(--gold);transition:width .25s var(--ease)}
+.nav-links a:hover{color:var(--espresso)}.nav-links a:hover::after{width:100%}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--espresso);color:var(--cream);
+  padding:11px 20px;border-radius:var(--r-pill);font-weight:600;font-size:.92rem;min-height:44px;
+  transition:transform .25s var(--ease),background .2s}
+.nav-cta svg{width:18px;height:18px}
+.nav-cta:hover{transform:translateY(-2px);background:var(--espresso-2)}
+.menu-btn{display:none;width:46px;height:46px;align-items:center;justify-content:center;
+  border-radius:12px;color:var(--espresso)}
+.menu-btn svg{width:26px;height:26px}
+
+/* ============ HERO ============ */
+.hero{padding-top:clamp(120px,16vw,180px);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5rem);margin:18px 0 22px}
+.hero h1 em{font-style:italic;color:var(--gold-ink);font-weight:400}
+.hero .lead{font-size:1.18rem;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 28px}
+.hero-rating{display:flex;align-items:center;gap:14px;padding-top:26px;border-top:1px solid var(--sand-line)}
+.stars{display:flex;gap:3px;color:var(--gold)}
+.stars svg{width:20px;height:20px;fill:currentColor}
+.hero-rating b{font-family:var(--display);font-size:1.15rem;font-weight:600}
+.hero-rating span{color:var(--ink-soft);font-size:.95rem}
+
+/* hero media (video) — landscape panel feathered into the background, no hard frame */
+.hero-media{position:relative;width:100%;aspect-ratio:4/3.35;align-self:center;isolation:isolate}
+.hm-glow{position:absolute;inset:-8% -5%;z-index:-1;border-radius:50%;
+  background:radial-gradient(ellipse 60% 66% at 52% 49%,var(--gold-soft),rgba(229,179,61,.5) 42%,rgba(194,103,74,.2) 64%,transparent 78%);
+  filter:blur(16px)}
+.hm-glow::after{content:"";position:absolute;right:-2%;bottom:0;width:40%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,var(--clay-soft),rgba(194,103,74,.22) 56%,transparent 74%);filter:blur(14px)}
+.hm-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;
+  filter:brightness(1.08) saturate(1.07) contrast(1.02);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 15%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 15%,#000 85%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 15%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 15%,#000 85%,transparent 100%);
+  mask-composite:intersect}
+.hm-cap{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);z-index:2;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(43,39,35,.8);color:var(--cream);border:1px solid rgba(240,206,126,.32);
+  padding:9px 16px;border-radius:var(--r-pill);font-weight:600;font-size:.82rem;backdrop-filter:blur(8px);
+  box-shadow:var(--shadow-card);white-space:nowrap}
+.hm-cap svg{width:15px;height:15px;color:var(--gold)}
+
+/* ============ MARQUEE BAR ============ */
+.strip{background:var(--espresso);color:var(--cream);padding:0;overflow:hidden}
+.strip-row{display:flex;gap:48px;align-items:center;white-space:nowrap;padding:18px 0;
+  animation:slide 28s linear infinite;width:max-content}
+.strip-row span{font-family:var(--display);font-style:italic;font-size:1.15rem;display:inline-flex;
+  align-items:center;gap:14px;opacity:.92}
+.strip-row span::after{content:"✦";color:var(--gold);font-style:normal;margin-left:14px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ============ STATS ============ */
+.stats{background:var(--sand)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat{text-align:center;padding:14px}
+.stat .num{font-family:var(--display);font-weight:600;font-size:clamp(2.4rem,5vw,3.4rem);
+  line-height:1;color:var(--espresso)}
+.stat .num em{color:var(--gold-ink);font-style:normal}
+.stat .lbl{margin-top:10px;color:var(--ink-soft);font-size:.95rem;font-weight:500}
+
+/* ============ SERVICES (scroll-pinned scrollytelling) ============ */
+.svc{background:var(--cream);padding:0}
+.svc-scroll{position:relative;height:460vh}
+.svc-sticky{position:sticky;top:0;height:100vh;min-height:620px;display:flex;align-items:center;overflow:hidden}
+.svc-pin{display:grid;grid-template-columns:1fr 1.04fr;gap:56px;align-items:center;width:100%}
+/* rail */
+.svc-rail{max-width:560px}
+.svc-title{font-size:clamp(1.9rem,3.3vw,2.9rem);margin:10px 0 24px}
+.svc-list{list-style:none;margin:0;padding:0}
+.svc-item{border-top:1px solid var(--sand-line)}
+.svc-item:last-child{border-bottom:1px solid var(--sand-line)}
+.svc-item-btn{display:flex;gap:18px;align-items:flex-start;width:100%;text-align:left;background:none;
+  padding:15px 4px;cursor:pointer}
+.svc-num{font-family:var(--display);font-size:1rem;font-weight:600;color:var(--sand-line);min-width:26px;
+  padding-top:5px;transition:color .35s var(--ease)}
+.svc-item-main{flex:1;min-width:0}
+.svc-name{display:block;font-family:var(--display);font-size:1.34rem;font-weight:500;color:var(--ink-soft);
+  transition:color .35s var(--ease)}
+.svc-tag{display:block;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold-ink);max-height:0;opacity:0;overflow:hidden;transition:max-height .4s var(--ease),opacity .35s}
+.svc-desc{display:block;color:var(--ink-soft);font-size:1rem;line-height:1.55;
+  max-height:0;opacity:0;overflow:hidden;transition:max-height .5s var(--ease),opacity .4s,margin .4s}
+.svc-item.is-active .svc-name{color:var(--espresso)}
+.svc-item.is-active .svc-num{color:var(--gold-ink)}
+.svc-item.is-active .svc-tag{max-height:22px;opacity:1;margin-top:6px}
+.svc-item.is-active .svc-desc{max-height:130px;opacity:1;margin-top:8px}
+/* visual */
+.svc-visual{position:relative}
+.svc-photo{position:relative;aspect-ratio:4/3.5;border-radius:var(--r-lg);overflow:hidden;
+  background:var(--sand);box-shadow:var(--shadow-soft)}
+.svc-shot{position:absolute;inset:0;opacity:0;transform:scale(1.05);
+  transition:opacity .6s var(--ease),transform .9s var(--ease)}
+.svc-shot.is-active{opacity:1;transform:none}
+.svc-img{width:100%;height:100%;object-fit:cover;display:block}
+.svc-ph{position:absolute;inset:16px;border:2px dashed var(--sand-line);border-radius:calc(var(--r-lg) - 10px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:22px;
+  background:linear-gradient(160deg,var(--cream-2),var(--sand))}
+.svc-ph svg{width:42px;height:42px;color:var(--gold);stroke-width:1.4}
+.svc-ph b{font-family:var(--display);font-weight:600;font-size:1.18rem;color:var(--espresso)}
+.svc-ph span{font-size:.9rem;color:var(--ink-soft)}
+.svc-shot-label{position:absolute;left:18px;bottom:18px;z-index:2;display:inline-flex;align-items:center;gap:9px;
+  background:rgba(43,39,35,.82);color:var(--cream);padding:9px 16px;border-radius:var(--r-pill);
+  backdrop-filter:blur(6px);font-weight:600;font-size:.86rem;box-shadow:var(--shadow-card)}
+.svc-shot-label .l-num{color:var(--gold-soft);font-family:var(--display);font-weight:600}
+.svc-meta{display:flex;align-items:center;gap:18px;margin-top:22px}
+.svc-progress{flex:1;height:3px;background:var(--sand-line);border-radius:2px;overflow:hidden}
+.svc-progress-bar{display:block;height:100%;width:0;background:var(--gold);border-radius:2px}
+.svc-counter{font-family:var(--display);font-size:.95rem;color:var(--ink-soft);white-space:nowrap}
+.svc-counter b{color:var(--espresso);font-size:1.2rem}
+.svc-cta{margin-left:auto}
+.svc-hint{margin-top:14px;font-size:.82rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px;opacity:.8}
+.svc-hint svg{width:16px;height:16px;color:var(--gold-ink)}
+
+/* ============ ABOUT (dark band) ============ */
+.about{background:var(--espresso);color:var(--cream);border-radius:0}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about .section-title{color:var(--cream)}
+.about .section-title em{font-style:italic;color:var(--gold)}
+.about p{color:rgba(250,246,239,.74);font-size:1.06rem;margin-bottom:18px;max-width:54ch}
+.about-list{display:grid;gap:14px;margin-top:26px}
+.about-list li{display:flex;gap:14px;align-items:flex-start;color:rgba(250,246,239,.9);font-size:1rem}
+.about-list svg{width:24px;height:24px;color:var(--gold);flex:none;margin-top:1px}
+.about-card{background:linear-gradient(160deg,rgba(229,179,61,.14),rgba(194,103,74,.1));
+  border:1px solid rgba(240,206,126,.22);border-radius:var(--r-lg);padding:40px;backdrop-filter:blur(6px)}
+.about-card .big{font-family:var(--display);font-size:clamp(3rem,7vw,4.6rem);font-weight:600;
+  color:var(--gold);line-height:1}
+.about-card .big-sub{font-family:var(--script);font-size:1.7rem;color:var(--clay-soft);margin-bottom:18px}
+.about-card hr{border:none;height:1px;background:rgba(240,206,126,.2);margin:24px 0}
+.about-mini{display:flex;justify-content:space-between;gap:16px}
+.about-mini div{text-align:center}
+.about-mini .m-num{font-family:var(--display);font-size:1.7rem;font-weight:600;color:var(--cream)}
+.about-mini .m-lbl{font-size:.82rem;color:rgba(250,246,239,.6);margin-top:4px}
+
+/* ============ REVIEWS CAROUSEL ============ */
+.reviews-stage{position:relative;background:linear-gradient(160deg,rgba(229,179,61,.14),rgba(194,103,74,.1));
+  border:1px solid rgba(240,206,126,.22);border-radius:var(--r-lg);padding:30px 32px 24px;
+  backdrop-filter:blur(6px);display:flex;flex-direction:column;gap:20px}
+.rev-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.rev-g{display:flex;align-items:center;gap:12px}
+.rev-g-logo{width:34px;height:34px;flex:none}
+.rev-g-name{font-weight:700;color:var(--cream);font-size:.98rem}
+.rev-g-rate{font-size:.84rem;color:rgba(250,246,239,.72);display:flex;align-items:center;gap:7px;margin-top:2px}
+.rev-g-rate b{color:var(--gold);font-family:var(--display);font-weight:600}
+.rev-g-stars{color:var(--gold);letter-spacing:1.5px;font-size:.8rem}
+.rev-quote{font-family:var(--display);font-size:3.6rem;line-height:.5;color:rgba(240,206,126,.4);
+  font-style:italic;align-self:flex-start;user-select:none}
+.rev-viewport{overflow:hidden}
+.rev-track{display:flex;align-items:stretch;transition:transform .6s var(--ease)}
+.rev-slide{min-width:100%;display:flex;flex-direction:column;gap:15px}
+.rev-stars-row{display:flex;gap:3px;color:var(--gold)}
+.rev-stars-row svg{width:18px;height:18px;fill:currentColor}
+.rev-text{color:rgba(250,246,239,.93);font-size:1.06rem;line-height:1.62;margin:0}
+.rev-author{display:flex;align-items:center;gap:13px;margin-top:auto;padding-top:4px}
+.rev-ava{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:700;font-size:.92rem;color:var(--espresso);background:linear-gradient(150deg,var(--gold-soft),var(--gold))}
+.rev-name{display:block;font-weight:600;color:var(--cream);font-size:1rem}
+.rev-meta{display:block;font-size:.82rem;color:rgba(250,246,239,.62)}
+.rev-controls{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding-top:18px;border-top:1px solid rgba(240,206,126,.18)}
+.rev-dots{display:flex;gap:8px}
+.rev-dot{width:9px;height:9px;border-radius:50%;background:rgba(250,246,239,.3);padding:0;
+  transition:background .25s,width .25s var(--ease)}
+.rev-dot[aria-current="true"]{background:var(--gold);width:24px;border-radius:5px}
+.rev-nav{display:flex;gap:8px}
+.rev-arrow{width:42px;height:42px;border-radius:50%;border:1px solid rgba(240,206,126,.3);
+  display:grid;place-items:center;color:var(--cream);transition:background .2s,transform .2s,border-color .2s}
+.rev-arrow:hover{background:rgba(240,206,126,.16);border-color:rgba(240,206,126,.55);transform:translateY(-2px)}
+.rev-arrow svg{width:20px;height:20px;stroke-width:2}
+.rev-all{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;color:var(--gold-soft);
+  font-weight:600;align-self:flex-start}
+.rev-all:hover{color:var(--gold)}
+.rev-all svg{width:15px;height:15px;transition:transform .2s}
+.rev-all:hover svg{transform:translateX(3px)}
+
+/* ============ GALLERY ============ */
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:16px;margin-top:44px}
+.gal{position:relative;display:block;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--sand-line);
+  background:var(--sand);transition:transform .35s var(--ease),box-shadow .35s}
+.gal:hover{transform:translateY(-3px);box-shadow:var(--shadow-card)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
+.gal:hover img{transform:scale(1.06)}
+.gal::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(43,39,35,.62),rgba(43,39,35,0) 50%)}
+.gal.tall{grid-row:span 2}
+.gal .glabel{position:absolute;bottom:14px;left:16px;z-index:2;font-family:var(--display);font-style:italic;
+  font-size:1.06rem;font-weight:500;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.gal .ig-ico{position:absolute;top:12px;right:12px;z-index:2;width:32px;height:32px;border-radius:9px;
+  display:grid;place-items:center;background:rgba(250,246,239,.2);backdrop-filter:blur(5px);color:#fff;
+  opacity:0;transform:translateY(-5px);transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.gal:hover .ig-ico{opacity:1;transform:none}
+.gal .ig-ico svg{width:17px;height:17px}
+.gal-note{margin-top:24px;display:flex;align-items:center;gap:12px;justify-content:center;
+  color:var(--ink-soft);font-size:.95rem}
+.gal-note a{color:var(--clay-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* ============ CONTACT ============ */
+.contact{background:var(--sand)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:stretch}
+.info-list{display:grid;gap:18px;margin:30px 0}
+.info-item{display:flex;gap:16px;align-items:flex-start;background:var(--white);
+  border:1px solid var(--sand-line);border-radius:var(--r-md);padding:18px 20px;transition:transform .25s var(--ease)}
+.info-item:hover{transform:translateX(4px)}
+.info-item .ii-ico{width:46px;height:46px;border-radius:12px;background:var(--cream-2);
+  display:grid;place-items:center;color:var(--gold-ink);flex:none}
+.info-item .ii-ico svg{width:22px;height:22px;stroke-width:1.7}
+.info-item .lbl{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-soft);font-weight:600}
+.info-item .val{font-weight:600;font-size:1.05rem;margin-top:2px}
+.info-item a.val:hover{color:var(--clay-ink)}
+.map-wrap{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--sand-line);
+  box-shadow:var(--shadow-card);min-height:420px}
+.map-wrap iframe{width:100%;height:100%;min-height:420px;border:0;display:block;filter:saturate(.92)}
+.contact-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+
+/* ============ FOOTER ============ */
+footer{background:var(--espresso-2);color:var(--cream);padding:64px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot-brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:1.3rem;font-weight:600;margin-bottom:16px}
+.foot-brand img{width:46px;height:46px;border-radius:12px}
+.foot-brand span{color:var(--gold)}
+footer p{color:rgba(250,246,239,.62);font-size:.96rem;max-width:38ch}
+.foot-h{font-family:var(--display);font-size:1.1rem;margin-bottom:16px;color:var(--gold-soft)}
+.foot-links{display:grid;gap:10px}
+.foot-links a{color:rgba(250,246,239,.74);font-size:.96rem;transition:color .2s}
+.foot-links a:hover{color:var(--gold)}
+.foot-soc{display:flex;gap:12px;margin-top:6px}
+.foot-soc a{width:44px;height:44px;border-radius:12px;border:1px solid rgba(250,246,239,.16);
+  display:grid;place-items:center;color:var(--cream);transition:background .2s,transform .2s}
+.foot-soc a:hover{background:var(--gold);color:var(--espresso);transform:translateY(-3px)}
+.foot-soc svg{width:22px;height:22px}
+.foot-bot{margin-top:48px;padding-top:24px;border-top:1px solid rgba(250,246,239,.12);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:rgba(250,246,239,.5);font-size:.86rem}
+
+/* ============ STICKY WHATSAPP ============ */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:90;width:62px;height:62px;border-radius:50%;
+  background:#25D366;color:#fff;display:grid;place-items:center;
+  box-shadow:0 14px 34px -10px rgba(37,211,102,.7);transition:transform .28s var(--ease)}
+.wa-float svg{width:32px;height:32px}
+.wa-float:hover{transform:scale(1.08) translateY(-2px)}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;
+  animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+
+/* ============ REVEAL ANIM ============ */
+/* content is visible by default; hidden state applies only when JS is active (.js on <html>) */
+.reveal{transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .reveal{opacity:0;transform:translateY(28px)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-media{max-width:440px;margin:0 auto;order:-1}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:30px 16px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .gal-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:680px){
+  .nav-links{display:none}
+  .menu-btn{display:flex}
+  .nav-cta{display:none}
+  body{font-size:16px}
+  section{padding:64px 0}
+  .hero-cta{flex-direction:column}.hero-cta .btn{width:100%}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:140px}
+  .foot-grid{grid-template-columns:1fr}
+  .about-mini{flex-wrap:wrap}
+}
+@media (max-width:420px){
+  .stats-grid{grid-template-columns:1fr 1fr}
+}
+
+/* services pinned — mobile: photo on top + active category only */
+@media (max-width:860px){
+  .svc{padding:0}
+  .svc-scroll{height:440vh}
+  .svc-sticky{height:100svh;min-height:0;padding:84px 0 26px;align-items:flex-start}
+  .svc-pin{grid-template-columns:1fr;gap:20px;align-content:start}
+  .svc-visual{order:-1}
+  .svc-photo{aspect-ratio:4/3.1}
+  .svc-title{display:none}
+  .svc-rail{max-width:none}
+  .svc-list{border-top:none}
+  .svc-item{border:none !important}
+  .svc-item:not(.is-active){display:none}
+  .svc-item-btn{padding:2px 0;pointer-events:none}
+  .svc-num{display:none}
+  .svc-name{font-size:1.5rem}
+  .svc-meta{margin-top:16px}
+}
+
+/* mobile menu panel */
+.m-panel{position:fixed;inset:0;z-index:150;background:rgba(43,39,35,.5);backdrop-filter:blur(4px);
+  opacity:0;visibility:hidden;transition:opacity .3s}
+.m-panel.open{opacity:1;visibility:visible}
+.m-panel .sheet{position:absolute;top:0;right:0;width:min(80%,320px);height:100%;background:var(--cream);
+  padding:80px 30px 30px;transform:translateX(100%);transition:transform .35s var(--ease);
+  display:flex;flex-direction:column;gap:8px}
+.m-panel.open .sheet{transform:none}
+.m-panel .sheet a{padding:14px 6px;font-size:1.1rem;font-weight:500;border-bottom:1px solid var(--sand-line)}
+.m-panel .sheet .btn{margin-top:20px}
+.m-close{position:absolute;top:24px;right:24px;width:46px;height:46px;display:grid;place-items:center;color:var(--espresso)}
+.m-close svg{width:28px;height:28px}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn,.card,.info-item,.nav-cta,.wa-float,.rev-track,.rev-dot{transition:none}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">İçeriğe geç</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand" aria-label="LETA PLUS ana sayfa">
+      <img src="logo.jpg" alt="LETA PLUS logosu" width="42" height="42" />
+      <span><b>LETA</b> <span>plus</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/905323908550" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.978zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.078 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+      WhatsApp
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- mobile sheet -->
+<div class="m-panel" id="mPanel" aria-hidden="true">
+  <div class="sheet">
+    <button class="m-close" id="mClose" aria-label="Menüyü kapat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+    </button>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#iletisim">İletişim</a>
+    <a class="btn btn-primary" href="https://wa.me/905323908550" target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="kicker">Ödemiş · İzmir</span>
+      <p class="eyebrow" style="margin-top:14px">kendine vakit ayır</p>
+      <h1>Yeni nesil <em>kilo kontrol</em> &amp; bakım merkezi</h1>
+      <p class="lead">Bölgesel incelmeden cilt bakımına, lazer epilasyondan kalıcı makyaja — LETA PLUS'ta daha fit, daha bakımlı ve daha özgüvenli bir sürecin yanındayız.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://wa.me/905323908550" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.978z"/></svg>
+          Randevu Al
+        </a>
+        <a class="btn btn-ghost" href="tel:+905323908550">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          0532 390 85 50
+        </a>
+      </div>
+      <div class="hero-rating">
+        <div class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <div><b>5.0</b> <span>· 101 Google yorumu</span></div>
+      </div>
+    </div>
+
+    <div class="hero-media reveal">
+      <div class="hm-glow" aria-hidden="true"></div>
+      <video class="hm-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
+        <source src="g%C3%B6rseller/hero-massage.mp4" type="video/mp4" />
+      </video>
+      <span class="hm-cap" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"/></svg>
+        Leta Plus'tan kareler
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="strip" aria-hidden="true">
+  <div class="strip-row">
+    <span>Leta Vacu</span><span>Leta Roll</span><span>EMS Ultra</span><span>G5 Masajı</span><span>Lazer Epilasyon</span><span>Pilates</span><span>Cilt Bakımı</span><span>Kalıcı Makyaj</span>
+    <span>Leta Vacu</span><span>Leta Roll</span><span>EMS Ultra</span><span>G5 Masajı</span><span>Lazer Epilasyon</span><span>Pilates</span><span>Cilt Bakımı</span><span>Kalıcı Makyaj</span>
+  </div>
+</div>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Sosyal kanıt">
+  <div class="wrap stats-grid">
+    <div class="stat reveal">
+      <div class="num"><em data-count="5" data-decimals="1">5.0</em></div>
+      <div class="lbl">Google puanı</div>
+    </div>
+    <div class="stat reveal">
+      <div class="num"><span data-count="101">0</span></div>
+      <div class="lbl">Google yorumu</div>
+    </div>
+    <div class="stat reveal">
+      <div class="num"><span data-count="3340">0</span></div>
+      <div class="lbl">Instagram takipçisi</div>
+    </div>
+    <div class="stat reveal">
+      <div class="num"><span data-count="10">0</span><em>+</em></div>
+      <div class="lbl">Uzman hizmet</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (scroll-pinned) ============ -->
+<!--
+  GÖRSEL EKLEME: Her .svc-shot içindeki <div class="svc-ph">…</div> placeholder'ı,
+  gerçek fotoğrafı koyduğunda şununla değiştir:
+     <img class="svc-img" src="görseller/DOSYA.jpg" alt="Kategori açıklaması" />
+  .svc-shot-label etiketi olduğu gibi kalabilir.
+-->
+<section id="hizmetler" class="svc">
+  <div class="svc-scroll" data-svc-steps="6">
+    <div class="svc-sticky">
+      <div class="wrap svc-pin">
+
+        <!-- LEFT: kategori listesi -->
+        <div class="svc-rail">
+          <span class="kicker">Hizmetlerimiz</span>
+          <h2 class="svc-title">Bedenine ve cildine<br>özel bakım menüsü</h2>
+          <ol class="svc-list">
+            <li class="svc-item is-active" data-step="0">
+              <button class="svc-item-btn" type="button">
+                <span class="svc-num">01</span>
+                <span class="svc-item-main">
+                  <span class="svc-name">Leta Vacu &amp; Leta Roll</span>
+                  <span class="svc-tag">Vücut Şekillendirme</span>
+                  <span class="svc-desc">Vakum ve roller teknolojisiyle bölgesel incelme, ödem atımı ve cilt sıkılaştırmaya destek — daha şekilli, daha hafif bir görünüm.</span>
+                </span>
+              </button>
+            </li>
+            <li class="svc-item" data-step="1">
+              <button class="svc-item-btn" type="button">
+                <span class="svc-num">02</span>
+                <span class="svc-item-main">
+                  <span class="svc-name">EMS Ultra &amp; G5 Masajı</span>
+                  <span class="svc-tag">Sıkılaşma &amp; Selülit</span>
+                  <span class="svc-desc">Kas uyarımı, ultrason ve mekanik masajla sıkılaşmaya ve selülit görünümünü azaltmaya destek olan profesyonel seanslar.</span>
+                </span>
+              </button>
+            </li>
+            <li class="svc-item" data-step="2">
+              <button class="svc-item-btn" type="button">
+                <span class="svc-num">03</span>
+                <span class="svc-item-main">
+                  <span class="svc-name">Lazer Epilasyon</span>
+                  <span class="svc-tag">Pürüzsüz Cilt</span>
+                  <span class="svc-desc">Diode lazer ile hızlı, konforlu ve etkili istenmeyen tüy uygulaması; ağda ve jilet derdine son.</span>
+                </span>
+              </button>
+            </li>
+            <li class="svc-item" data-step="3">
+              <button class="svc-item-btn" type="button">
+                <span class="svc-num">04</span>
+                <span class="svc-item-main">
+                  <span class="svc-name">Cilt Bakımı</span>
+                  <span class="svc-tag">Cilt Sağlığı</span>
+                  <span class="svc-desc">Cilt tipine özel temizleme, nemlendirme ve canlandırma bakımlarıyla taze, ışıltılı bir görünüm.</span>
+                </span>
+              </button>
+            </li>
+            <li class="svc-item" data-step="4">
+              <button class="svc-item-btn" type="button">
+                <span class="svc-num">05</span>
+                <span class="svc-item-main">
+                  <span class="svc-name">Kirpik, Kaş &amp; Kalıcı Makyaj</span>
+                  <span class="svc-tag">Bakış &amp; Estetik</span>
+                  <span class="svc-desc">Kirpik lifting, microblading ve kalıcı makyaj ile doğal, kalıcı ve bakımlı bir ifade.</span>
+                </span>
+              </button>
+            </li>
+            <li class="svc-item" data-step="5">
+              <button class="svc-item-btn" type="button">
+                <span class="svc-num">06</span>
+                <span class="svc-item-main">
+                  <span class="svc-name">Pilates &amp; Masaj</span>
+                  <span class="svc-tag">Aktif Yaşam &amp; Rahatlama</span>
+                  <span class="svc-desc">Reformer pilates, spinning ve rahatlatıcı vücut/kafa masajlarıyla forma ve huzura destek.</span>
+                </span>
+              </button>
+            </li>
+          </ol>
+        </div>
+
+        <!-- RIGHT: senkron görsel -->
+        <div class="svc-visual">
+          <div class="svc-photo">
+            <div class="svc-shot is-active" data-step="0">
+              <div class="svc-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg><b>Görsel yüklenecek</b><span>Leta Vacu &amp; Leta Roll</span></div>
+              <span class="svc-shot-label"><span class="l-num">01</span> Vücut Şekillendirme</span>
+            </div>
+            <div class="svc-shot" data-step="1">
+              <div class="svc-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg><b>Görsel yüklenecek</b><span>EMS Ultra &amp; G5 Masajı</span></div>
+              <span class="svc-shot-label"><span class="l-num">02</span> Sıkılaşma &amp; Selülit</span>
+            </div>
+            <div class="svc-shot" data-step="2">
+              <div class="svc-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg><b>Görsel yüklenecek</b><span>Lazer Epilasyon</span></div>
+              <span class="svc-shot-label"><span class="l-num">03</span> Pürüzsüz Cilt</span>
+            </div>
+            <div class="svc-shot" data-step="3">
+              <div class="svc-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg><b>Görsel yüklenecek</b><span>Cilt Bakımı</span></div>
+              <span class="svc-shot-label"><span class="l-num">04</span> Cilt Sağlığı</span>
+            </div>
+            <div class="svc-shot" data-step="4">
+              <div class="svc-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg><b>Görsel yüklenecek</b><span>Kirpik, Kaş &amp; Kalıcı Makyaj</span></div>
+              <span class="svc-shot-label"><span class="l-num">05</span> Bakış &amp; Estetik</span>
+            </div>
+            <div class="svc-shot" data-step="5">
+              <div class="svc-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg><b>Görsel yüklenecek</b><span>Pilates &amp; Masaj</span></div>
+              <span class="svc-shot-label"><span class="l-num">06</span> Aktif Yaşam &amp; Rahatlama</span>
+            </div>
+          </div>
+          <div class="svc-meta">
+            <span class="svc-progress"><span class="svc-progress-bar"></span></span>
+            <span class="svc-counter"><b>01</b> / 06</span>
+            <a class="btn btn-dark svc-cta" href="https://wa.me/905323908550" target="_blank" rel="noopener">Fiyat &amp; Bilgi Al</a>
+          </div>
+          <p class="svc-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"/></svg> Kaydırarak tüm hizmetleri keşfedin</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="hakkimizda">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="kicker">Hakkımızda</span>
+      <h2 class="section-title">Ödemiş'in <em>güvenilen</em> bakım adresi</h2>
+      <p>LETA PLUS, kilo kontrolü ve vücut bakımını modern cihazlar, hijyenik bir ortam ve uzman bir ekiple buluşturan yeni nesil bir merkez. Amacımız tek bir uygulama değil; kendini iyi hissetmeni sağlayan bütünsel bir bakım deneyimi.</p>
+      <p>Her cilt ve her beden farklıdır — bu yüzden sana özel planlanan seanslarla, gerçek ve sürdürülebilir sonuçlara odaklanıyoruz.</p>
+      <ul class="about-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Profesyonel cihazlar &amp; hijyenik uygulama ortamı</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Kişiye özel seans planlaması</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> 101 yorumda 5.0 puanla kanıtlanmış memnuniyet</li>
+      </ul>
+    </div>
+
+    <div class="reviews-stage reveal" data-carousel role="group" aria-roledescription="carousel" aria-label="Google müşteri yorumları" tabindex="0">
+      <div class="rev-top">
+        <div class="rev-g">
+          <svg class="rev-g-logo" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/>
+            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/>
+            <path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z"/>
+            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38z"/>
+          </svg>
+          <div>
+            <span class="rev-g-name">Google Yorumları</span>
+            <span class="rev-g-rate"><span class="rev-g-stars" aria-hidden="true">★★★★★</span> <b>5.0</b> · 101 yorum</span>
+          </div>
+        </div>
+        <span class="rev-quote" aria-hidden="true">&rdquo;</span>
+      </div>
+
+      <div class="rev-viewport">
+        <ul class="rev-track" style="padding:0;margin:0;list-style:none">
+          <li class="rev-slide" role="group" aria-roledescription="yorum" aria-label="3 yorumdan 1.">
+            <div class="rev-stars-row" aria-label="5 yıldız">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="rev-text">Leta Plus'la Selinay Hanım sayesinde tanıştım; çok samimi ve profesyonel bir Pilates eğitmeni. İlgi ve emekleri için çok teşekkürler — sayesinde diğer hizmetlerden de yararlanmaya karar verdim.</p>
+            <div class="rev-author">
+              <span class="rev-ava" aria-hidden="true">GÖ</span>
+              <div><span class="rev-name">Gülşer Özdemir</span><span class="rev-meta">Pilates · 7 ay önce</span></div>
+            </div>
+          </li>
+
+          <li class="rev-slide" role="group" aria-roledescription="yorum" aria-label="3 yorumdan 2." aria-hidden="true">
+            <div class="rev-stars-row" aria-label="5 yıldız">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="rev-text">Lazer epilasyonda çok başarılılar; 7 seanstır geliyorum ve ilk 3 seansta farkı gördüm. Leta Plus ailesine, özellikle seanslarıma giren Hicran abla'ya sonsuz teşekkürler.</p>
+            <div class="rev-author">
+              <span class="rev-ava" aria-hidden="true">HÇ</span>
+              <div><span class="rev-name">Hatice Çınar</span><span class="rev-meta">Lazer Epilasyon · 6 ay önce</span></div>
+            </div>
+          </li>
+
+          <li class="rev-slide" role="group" aria-roledescription="yorum" aria-label="3 yorumdan 3." aria-hidden="true">
+            <div class="rev-stars-row" aria-label="5 yıldız">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="rev-text">Reformer pilates egzersizlerini bir kez aldım, artık bırakamıyorum. Eğitmenim Selinay'ın fizyoterapist olması sakatlanma riskini ortadan kaldırıyor; günün tüm yorgunluğunu atıyorum. İnanılmaz pozitif biri.</p>
+            <div class="rev-author">
+              <span class="rev-ava" aria-hidden="true">EÇ</span>
+              <div><span class="rev-name">Esra Çakan</span><span class="rev-meta">Reformer Pilates · 7 ay önce</span></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="rev-controls">
+        <div class="rev-dots" role="tablist" aria-label="Yorum seç">
+          <button class="rev-dot" type="button" aria-current="true" aria-label="1. yorum"></button>
+          <button class="rev-dot" type="button" aria-current="false" aria-label="2. yorum"></button>
+          <button class="rev-dot" type="button" aria-current="false" aria-label="3. yorum"></button>
+        </div>
+        <div class="rev-nav">
+          <button class="rev-arrow" type="button" data-prev aria-label="Önceki yorum">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="rev-arrow" type="button" data-next aria-label="Sonraki yorum">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <a class="rev-all" href="https://www.google.com/maps/place/?q=place_id:ChIJGVa1a3UTlKkR9mjOdfE_OVQ" target="_blank" rel="noopener">
+        Tüm 101 yorumu Google'da gör
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="galeri">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;max-width:620px;margin:0 auto">
+      <span class="kicker" style="justify-content:center">Galeri</span>
+      <h2 class="section-title">Merkezimizden kareler</h2>
+      <p class="lead" style="margin:0 auto">Uygulamalarımızı ve atmosferimizi en güncel haliyle Instagram'da paylaşıyoruz.</p>
+    </div>
+
+    <div class="gal-grid reveal" aria-label="Instagram'dan kareler">
+      <a class="gal tall" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="Lazer epilasyon — Instagram'da görüntüle">
+        <img src="g%C3%B6rseller/ig-lazer.jpg" alt="Leta Plus'ta lazer epilasyon uygulaması" loading="lazy" decoding="async" />
+        <span class="ig-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span>
+        <span class="glabel">Lazer Epilasyon</span>
+      </a>
+      <a class="gal" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="G5 bölgesel incelme — Instagram'da görüntüle">
+        <img src="g%C3%B6rseller/ig-g5.jpg" alt="Leta Plus'ta G5 bölgesel incelme uygulaması" loading="lazy" decoding="async" />
+        <span class="ig-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span>
+        <span class="glabel">G5 İncelme</span>
+      </a>
+      <a class="gal" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="Bölgesel incelme — Instagram'da görüntüle">
+        <img src="g%C3%B6rseller/ig-bolgesel.jpg" alt="Leta Plus'ta bölgesel incelme uygulaması" loading="lazy" decoding="async" />
+        <span class="ig-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span>
+        <span class="glabel">Bölgesel İncelme</span>
+      </a>
+      <a class="gal tall" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="Merkezimiz — Instagram'da görüntüle">
+        <img src="g%C3%B6rseller/ig-atmosfer.jpg" alt="Leta Plus merkezinden bir kare" loading="lazy" decoding="async" />
+        <span class="ig-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span>
+        <span class="glabel">Merkezimiz</span>
+      </a>
+      <a class="gal" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="Leta Roll — Instagram'da görüntüle">
+        <img src="g%C3%B6rseller/ig-leta-roll.jpg" alt="Leta Plus'ta Leta Roll uygulaması" loading="lazy" decoding="async" />
+        <span class="ig-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span>
+        <span class="glabel">Leta Roll</span>
+      </a>
+      <a class="gal" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="Kirpik lifting — Instagram'da görüntüle">
+        <img src="g%C3%B6rseller/ig-kirpik.jpg" alt="Leta Plus'ta kirpik lifting sonucu" loading="lazy" decoding="async" />
+        <span class="ig-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span>
+        <span class="glabel">Kirpik Lifting</span>
+      </a>
+    </div>
+
+    <p class="gal-note reveal">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+      Güncel kareler için <a href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener">@leta.plus</a> hesabımızı ziyaret edin.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="iletisim">
+  <div class="wrap">
+    <div class="reveal" style="margin-bottom:44px">
+      <span class="kicker">İletişim</span>
+      <h2 class="section-title">Randevunu oluştur, <br>güzelliğini erteleme</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <ul class="info-list">
+          <li class="info-item">
+            <span class="ii-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><div class="lbl">Adres</div><div class="val">Zafer Mah., Ortaç Sk. No:55/A<br>35750 Ödemiş / İzmir</div></div>
+          </li>
+          <li class="info-item">
+            <span class="ii-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><div class="lbl">Telefon</div><a class="val" href="tel:+905323908550">+90 532 390 85 50</a></div>
+          </li>
+          <li class="info-item">
+            <span class="ii-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+            <div><div class="lbl">Instagram</div><a class="val" href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener">@leta.plus</a></div>
+          </li>
+          <li class="info-item">
+            <span class="ii-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><div class="lbl">Çalışma Saatleri</div><div class="val">Pzt–Cmt 09:00–19:00<br><span style="font-weight:400;color:var(--ink-soft);font-size:.95rem">Yoğun dönemlerde Pazar da hizmetinizdeyiz</span></div></div>
+          </li>
+        </ul>
+        <div class="contact-cta">
+          <a class="btn btn-primary" href="https://wa.me/905323908550" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.978z"/></svg>
+            WhatsApp'tan Yaz
+          </a>
+          <a class="btn btn-ghost" href="tel:+905323908550">Hemen Ara</a>
+        </div>
+      </div>
+
+      <div class="map-wrap reveal">
+        <iframe
+          title="LETA PLUS konum haritası — Ödemiş"
+          src="https://maps.google.com/maps?q=Leta%20Plus%20Zafer%20Mah.%20Orta%C3%A7%20Sk.%20No%3A55%2FA%20%C3%96demi%C5%9F%20%C4%B0zmir&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="logo.jpg" alt="LETA PLUS logosu" width="46" height="46" />
+          LETA <span>plus</span>
+        </div>
+        <p>Yeni nesil kilo kontrol &amp; bakım merkezi. Ödemiş, İzmir'de daha fit ve bakımlı bir sen için yanındayız.</p>
+        <div class="foot-soc">
+          <a href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://wa.me/905323908550" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.978z"/></svg>
+          </a>
+          <a href="tel:+905323908550" aria-label="Telefon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3 class="foot-h">Hizmetler</h3>
+        <div class="foot-links">
+          <a href="#hizmetler">Bölgesel İncelme</a>
+          <a href="#hizmetler">Lazer Epilasyon</a>
+          <a href="#hizmetler">Cilt Bakımı</a>
+          <a href="#hizmetler">Kalıcı Makyaj</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="foot-h">İletişim</h3>
+        <div class="foot-links">
+          <a href="tel:+905323908550">+90 532 390 85 50</a>
+          <a href="https://wa.me/905323908550" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.instagram.com/leta.plus/" target="_blank" rel="noopener">@leta.plus</a>
+          <a href="#iletisim">Zafer Mah., Ödemiş / İzmir</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 LETA PLUS · Yeni Nesil Kilo Kontrol &amp; Bakım Merkezi</span>
+      <span>Ödemiş · İzmir</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/905323908550" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.728-.978zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.078 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* nav scrolled state */
+  var nav = document.getElementById("nav");
+  function onScroll(){ nav.classList.toggle("scrolled", window.scrollY > 24); }
+  onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
+
+  /* mobile menu */
+  var panel = document.getElementById("mPanel"),
+      mBtn = document.getElementById("menuBtn"),
+      mClose = document.getElementById("mClose");
+  function openMenu(){ panel.classList.add("open"); panel.setAttribute("aria-hidden","false"); mBtn.setAttribute("aria-expanded","true"); }
+  function closeMenu(){ panel.classList.remove("open"); panel.setAttribute("aria-hidden","true"); mBtn.setAttribute("aria-expanded","false"); }
+  mBtn.addEventListener("click", openMenu);
+  mClose.addEventListener("click", closeMenu);
+  panel.addEventListener("click", function(e){ if(e.target === panel) closeMenu(); });
+  Array.prototype.forEach.call(panel.querySelectorAll("a"), function(a){ a.addEventListener("click", closeMenu); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeMenu(); });
+
+  /* reveal on scroll — scroll-based sweep: reliable in every environment,
+     including programmatic scroll, no-IntersectionObserver fallback, and screenshots */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  if(reduce){
+    reveals.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var pending = 0;
+    function sweep(){
+      var trigger = window.innerHeight * 0.92;
+      for(var i=0;i<reveals.length;i++){
+        var el = reveals[i];
+        if(el.classList.contains("in")) continue;
+        var r = el.getBoundingClientRect();
+        if(r.top < trigger && r.bottom > 0) el.classList.add("in");
+      }
+    }
+    /* synchronous sweep (cheap for a handful of nodes) + rAF coalescing where available */
+    function onScrollResize(){
+      sweep();
+      if(window.requestAnimationFrame && !pending){
+        pending = 1;
+        requestAnimationFrame(function(){ pending = 0; sweep(); });
+      }
+    }
+    window.addEventListener("scroll", onScrollResize, {passive:true});
+    window.addEventListener("resize", onScrollResize, {passive:true});
+    window.addEventListener("load", sweep);
+    sweep(); /* reveal whatever is in the initial viewport right away */
+  }
+
+  /* count-up */
+  function animateCount(el){
+    var target = parseFloat(el.getAttribute("data-count"));
+    var dec = parseInt(el.getAttribute("data-decimals") || "0", 10);
+    if(reduce){ el.textContent = format(target, dec); return; }
+    var start = null, dur = 1500;
+    function fmt(n){ return format(n, dec); }
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(target * eased);
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = fmt(target);
+    }
+    requestAnimationFrame(step);
+  }
+  function format(n, dec){
+    if(dec > 0) return n.toFixed(dec);
+    return Math.round(n).toLocaleString("tr-TR");
+  }
+  var counters = document.querySelectorAll("[data-count]");
+  if("IntersectionObserver" in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateCount(en.target); cio.unobserve(en.target); }
+      });
+    }, {threshold:0.6});
+    Array.prototype.forEach.call(counters, function(el){ cio.observe(el); });
+  } else {
+    Array.prototype.forEach.call(counters, function(el){ animateCount(el); });
+  }
+
+  /* reviews carousel — auto-advancing, pausable, keyboard + reduced-motion aware */
+  var stage = document.querySelector("[data-carousel]");
+  if(stage){
+    var track = stage.querySelector(".rev-track");
+    var slides = Array.prototype.slice.call(stage.querySelectorAll(".rev-slide"));
+    var dots = Array.prototype.slice.call(stage.querySelectorAll(".rev-dot"));
+    var prevBtn = stage.querySelector("[data-prev]");
+    var nextBtn = stage.querySelector("[data-next]");
+    var idx = 0, timer = null, DELAY = 5500;
+    function render(){
+      track.style.transform = "translateX(" + (-idx * 100) + "%)";
+      for(var i=0;i<dots.length;i++) dots[i].setAttribute("aria-current", i===idx ? "true" : "false");
+      for(var j=0;j<slides.length;j++) slides[j].setAttribute("aria-hidden", j===idx ? "false" : "true");
+    }
+    function go(i){ idx = (i + slides.length) % slides.length; render(); }
+    function adv(){ go(idx + 1); }
+    function start(){ if(reduce || timer || slides.length < 2) return; timer = setInterval(adv, DELAY); }
+    function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+    function restart(){ stop(); start(); }
+    dots.forEach(function(d,i){ d.addEventListener("click", function(){ go(i); restart(); }); });
+    if(nextBtn) nextBtn.addEventListener("click", function(){ adv(); restart(); });
+    if(prevBtn) prevBtn.addEventListener("click", function(){ go(idx - 1); restart(); });
+    stage.addEventListener("mouseenter", stop);
+    stage.addEventListener("mouseleave", start);
+    stage.addEventListener("focusin", stop);
+    stage.addEventListener("focusout", start);
+    stage.addEventListener("keydown", function(e){
+      if(e.key === "ArrowLeft"){ go(idx - 1); restart(); }
+      else if(e.key === "ArrowRight"){ adv(); restart(); }
+    });
+    render();
+    start();
+  }
+
+  /* services — scroll-pinned scrollytelling: active category + photo synced to scroll progress */
+  var svcScroll = document.querySelector(".svc-scroll");
+  if(svcScroll){
+    var svcSteps = parseInt(svcScroll.getAttribute("data-svc-steps"), 10) || 1;
+    var svcItems = [].slice.call(svcScroll.querySelectorAll(".svc-item"));
+    var svcShots = [].slice.call(svcScroll.querySelectorAll(".svc-shot"));
+    var svcBar = svcScroll.querySelector(".svc-progress-bar");
+    var svcCount = svcScroll.querySelector(".svc-counter b");
+    var svcCur = -1, svcTick = false;
+    function svcApply(){
+      var vh = window.innerHeight;
+      var total = svcScroll.offsetHeight - vh;
+      var scrolled = Math.min(Math.max(-svcScroll.getBoundingClientRect().top, 0), total > 0 ? total : 0);
+      var p = total > 0 ? scrolled / total : 0;
+      if(svcBar) svcBar.style.width = (p * 100).toFixed(1) + "%";
+      var idx = Math.max(0, Math.min(svcSteps - 1, Math.floor(p * svcSteps - 1e-6)));
+      if(idx !== svcCur){
+        svcCur = idx;
+        for(var i=0;i<svcItems.length;i++) svcItems[i].classList.toggle("is-active", i===idx);
+        for(var j=0;j<svcShots.length;j++) svcShots[j].classList.toggle("is-active", j===idx);
+        if(svcCount) svcCount.textContent = ("0" + (idx + 1)).slice(-2);
+      }
+    }
+    function svcOnScroll(){
+      svcApply();
+      if(!svcTick){ svcTick = true; requestAnimationFrame(function(){ svcTick = false; svcApply(); }); }
+    }
+    window.addEventListener("scroll", svcOnScroll, {passive:true});
+    window.addEventListener("resize", svcOnScroll, {passive:true});
+    svcItems.forEach(function(it, i){
+      var btn = it.querySelector(".svc-item-btn");
+      if(btn) btn.addEventListener("click", function(){
+        var total = svcScroll.offsetHeight - window.innerHeight;
+        var absTop = window.scrollY + svcScroll.getBoundingClientRect().top;
+        window.scrollTo({ top: absTop + ((i + 0.5) / svcSteps) * total, behavior: reduce ? "auto" : "smooth" });
+      });
+    });
+    svcApply();
+  }
+
+  /* hero video — honor reduced-motion, ensure muted autoplay starts */
+  var hv = document.querySelector(".hm-video");
+  if(hv){
+    if(reduce){
+      hv.removeAttribute("autoplay");
+      hv.addEventListener("loadeddata", function(){ try{ hv.pause(); }catch(e){} });
+    } else {
+      var pr = hv.play();
+      if(pr && pr.catch) pr.catch(function(){ /* autoplay blocked; stays on first frame */ });
+    }
+  }
+})();
+</script>
+</body>
+</html>
